@@ -28,11 +28,11 @@
         <kotlin.version>2.1.20</kotlin.version>
         <kotlin.compiler.jvmTarget>17</kotlin.compiler.jvmTarget>
         <maven.compiler.release>17</maven.compiler.release>
-        <kotlinx.coroutines.version>1.10.2</kotlinx.coroutines.version>
+        <kotlinx.coroutines.version>1.11.0</kotlinx.coroutines.version>
         <flatlaf.version>3.7.1</flatlaf.version>
-        <junit.version>6.0.3</junit.version>
-        <slf4j.version>2.0.17</slf4j.version>
-        <logback.version>1.5.32</logback.version>
+        <junit.version>6.1.0</junit.version>
+        <slf4j.version>2.0.18</slf4j.version>
+        <logback.version>1.5.34</logback.version>
         <!-- Plugin versions -->
         <maven.compiler.plugin.version>3.15.0</maven.compiler.plugin.version>
         <maven.surefire.plugin.version>3.5.5</maven.surefire.plugin.version>
@@ -47,7 +47,7 @@
         <jacoco.version>0.8.14</jacoco.version>
         <detekt.version>1.23.8</detekt.version>
         <versions.maven.plugin.version>2.21.0</versions.maven.plugin.version>
-        <jna.version>5.18.1</jna.version>
+        <jna.version>5.19.0</jna.version>
         <native.maven.plugin.version>1.0.0</native.maven.plugin.version>
         <maven.shade.plugin.version>3.6.2</maven.shade.plugin.version>
         <jetbrains.annotations.version>26.1.0</jetbrains.annotations.version>
